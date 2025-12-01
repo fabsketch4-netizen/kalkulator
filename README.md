@@ -1,0 +1,2 @@
+# kalkulator
+kalkulyator yaratish
